@@ -8,7 +8,7 @@
 - 🎓 I’m currently pursuing an **Integrated MTech in Computer Science (Data Science)** at Vellore Institute of Technology.
 - 🔭 I’m currently working on **Gamicgo**, **CCTV Event Clip Extraction**, and **Secure LLM Pipelines**.
 - 🌱 I’m currently refining my skills in **Advanced Machine Learning, Quantitative Finance, and Computer Vision**.
-- 👨‍💻 All of my projects and portfolio are available at [raghavmri.gamicgo.xyz](https://raghavmri.gamicgo.xyz/)
+- 👨‍💻 All of my projects and portfolio are available at [raghavmri.github.io](https://raghavmri.github.io/)
 - 💬 Ask me about **Python, Data Analytics, Algorithmic Tracking, and Full-Stack Web Dev**
 - ⚡ Fun fact: **My love language is high returns and low P/E ratios.**
 
